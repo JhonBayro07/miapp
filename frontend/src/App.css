@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  background-color: #f4f6f8;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+.contenedor {
+  width: 90%;
+  margin: 30px auto;
+}
+
+h1 {
+  text-align: center;
+  color: #1f2937;
+  margin-bottom: 25px;
+}
+
+h2 {
+  color: #374151;
+  margin-top: 0;
+}
+
+.tarjeta {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.formulario {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+input,
+select {
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.btn {
+  border: none;
+  padding: 9px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  margin: 2px;
+}
+
+.guardar {
+  background-color: #2563eb;
+  color: white;
+}
+
+.cancelar {
+  background-color: #6b7280;
+  color: white;
+}
+
+.editar {
+  background-color: #f59e0b;
+  color: white;
+}
+
+.eliminar {
+  background-color: #dc2626;
+  color: white;
+}
+
+.mensaje {
+  color: #166534;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th {
+  background-color: #1f2937;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  border: 1px solid #ddd;
+  padding: 9px;
+  text-align: center;
+}
+
+tr:nth-child(even) {
+  background-color: #f9fafb;
+}
